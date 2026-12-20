@@ -51,7 +51,7 @@ Carbure is released under the MIT license.
 | [Carbure-app-android](https://github.com/carbure-org/Carbure-app-android) | The Android app (Kotlin) |
 | [Carbure-docs](https://github.com/carbure-org/Carbure-docs) | Documentation and reference specification, published on [carbure.org](https://carbure.org/) |
 | [carbure_ynh](https://github.com/carbure-org/carbure_ynh) | The YunoHost package |
-| [Carbure-ScamPrint](https://github.com/carbure-org/Carbure-ScamPrint) | Open referential of suspicious French bank transaction labels |
+| [Carbure-scamprint](https://github.com/carbure-org/Carbure-scamprint) | Open referential of suspicious French bank transaction labels |
 
 ## Get started
 
