@@ -75,7 +75,7 @@ own database. No account to create, no subscription, no ads, no one reading over
 | [**Carbure for Android**](https://github.com/carbure-org/Carbure-app-android) | The native Android app, with biometrics and push notifications |
 | [**Carbure-docs**](https://github.com/carbure-org/Carbure-docs) | The documentation and reference specification, on [carbure.org](https://carbure.org/en/) |
 | [**carbure_ynh**](https://github.com/carbure-org/carbure_ynh) | One-click install on a YunoHost server |
-| [**Carbure ScamPrint**](https://github.com/carbure-org/Carbure-ScamPrint) | An open referential of scam labels on French bank statements |
+| [**Carbure ScamPrint**](https://github.com/carbure-org/Carbure-scamprint) | An open referential of scam labels on French bank statements |
 
 ## Join the community
 

@@ -77,7 +77,7 @@ créer, pas d'abonnement, pas de publicité, personne pour lire par-dessus votre
 | [**Carbure pour Android**](https://github.com/carbure-org/Carbure-app-android) | L'app Android native, avec biométrie et notifications push |
 | [**Carbure-docs**](https://github.com/carbure-org/Carbure-docs) | La documentation et la spécification de référence, sur [carbure.org](https://carbure.org/) |
 | [**carbure_ynh**](https://github.com/carbure-org/carbure_ynh) | L'installation en un clic sur un serveur YunoHost |
-| [**Carbure ScamPrint**](https://github.com/carbure-org/Carbure-ScamPrint) | Un référentiel ouvert des libellés d'arnaques sur les relevés bancaires |
+| [**Carbure ScamPrint**](https://github.com/carbure-org/Carbure-scamprint) | Un référentiel ouvert des libellés d'arnaques sur les relevés bancaires |
 
 ## Rejoindre la communauté
 
